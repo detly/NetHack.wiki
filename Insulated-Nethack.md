@@ -1,3 +1,5 @@
+# Insulated Nethack
+
 The aim is to have a version of Nethack with unmodified gameplay but to allow a user to run multiple instances of Nethack that don't interfere with each other, and to not require root access to install or maintain.
 
 This is only intended to run on Linux, although if other, similar operating systems could be supported with minimal effort, that would be good.
