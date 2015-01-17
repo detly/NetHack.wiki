@@ -1,4 +1,3 @@
-# Subprojects
 # Protocol Based, Insulated Nethack Port
 
 ## [[Insulated Nethack|insulated-nethack]]
